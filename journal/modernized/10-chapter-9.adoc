@@ -121,7 +121,7 @@ it is thought may prove both acceptable and instructive to some readers.
 --
 
 [.salutation]
-"`Dear Friend,
+Dear Friend,
 
 Strange as it may appear for one who has no acquaintance with you,
 to address you in this manner,
@@ -213,7 +213,7 @@ The reply:
 --
 
 [.salutation]
-"`Respected Friend,
+Respected Friend,
 
 For so I must call you,
 your very unexpected and highly welcome letter was delivered to me last Saturday evening.
@@ -274,7 +274,7 @@ After this, Wicklow so forcibly attracted my mind,
 that I saw no light on any other direction,
 and my true yokefellow Margaret Grubb having adopted the resolution,
 '`where you go I will go,`' we sent forward to
-have a meeting appointed therefor third-day;
+have a meeting appointed there for third-day;
 this, through gracious condescension,
 proved one concerning which it may be said that Truth rose into dominion.
 There was not so large a number as on some similar occasions,
@@ -387,7 +387,7 @@ so that there is cause for continued trust in the arm of divine sufficiency.`"
 
 === An Address to the French Prisoners at Kinsale
 
-"`The love of the gospel having lately engaged me to pay a religious visit to Kinsale,
+The love of the gospel having lately engaged me to pay a religious visit to Kinsale,
 where by the sorrowful effects of that spirit which causes wars in the earth,
 you have been cast into prison, I found my mind drawn towards you, my dear brethren.
 
